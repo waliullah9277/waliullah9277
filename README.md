@@ -1,11 +1,11 @@
-![Cover](https://i.imgur.com/bFHJFVb.png)
+![Cover](https://i.ibb.co.com/RTKwDJMc/linkedin-cover-high-resolution.png)
 
 <h1 align="center">Hi 👋, I'm Waliullah</h1>
 
 <h3 align="center">A passionate Full-Stack Developer from Bangladesh 🇧🇩</h3>
 
 <p align="center">
-  <a href="https://portfolio-waliullah-9277.netlify.app/" target="_blank">
+  <a href="https://waliullah-portfolio-me.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit-1F8AC1?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:waliullah9252@gmail.com">
@@ -110,7 +110,7 @@
 
 <p align="left">
 
-<a href="https://portfolio-waliullah-9277.netlify.app/" target="_blank">
+<a href="https://waliullah-portfolio-me.vercel.app/" target="_blank">
   <img
     src="https://img.shields.io/badge/Portfolio-1F8AC1?style=for-the-badge&logo=googlechrome&logoColor=white"
     height="35"
